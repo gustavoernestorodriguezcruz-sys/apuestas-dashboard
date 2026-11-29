@@ -3,7 +3,7 @@
     "home": "Botafogo FR",
     "away": "EC Bahia",
     "fecha": "2026-11-29T00:00:00Z",
-    "estado": "inplay",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -100,16 +100,6 @@
     }
   },
   {
-    "home": "Brighton & Hove Albion FC",
-    "away": "Newcastle United FC",
-    "fecha": "2026-11-29T14:05:00Z",
-    "estado": "timed",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
     "home": "Crystal Palace FC",
     "away": "Hull City AFC",
     "fecha": "2026-11-29T14:05:00Z",
@@ -120,8 +110,8 @@
     }
   },
   {
-    "home": "Sunderland AFC",
-    "away": "Tottenham Hotspur FC",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Newcastle United FC",
     "fecha": "2026-11-29T14:05:00Z",
     "estado": "timed",
     "odds": {},
@@ -132,6 +122,16 @@
   {
     "home": "Fulham FC",
     "away": "AFC Bournemouth",
+    "fecha": "2026-11-29T14:05:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Sunderland AFC",
+    "away": "Tottenham Hotspur FC",
     "fecha": "2026-11-29T14:05:00Z",
     "estado": "timed",
     "odds": {},
