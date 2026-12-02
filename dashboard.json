@@ -1,8 +1,98 @@
 [
   {
-    "home": "Coventry City FC",
-    "away": "Ipswich Town FC",
-    "fecha": "2026-12-01T20:00:00Z",
+    "home": "Real Sociedad de Fútbol",
+    "away": "Real Madrid CF",
+    "fecha": "2026-12-02T18:00:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Chelsea FC",
+    "away": "Crystal Palace FC",
+    "fecha": "2026-12-02T19:30:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Liverpool FC",
+    "away": "Sunderland AFC",
+    "fecha": "2026-12-02T19:30:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Manchester City FC",
+    "away": "Leeds United FC",
+    "fecha": "2026-12-02T19:30:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Hull City AFC",
+    "away": "Nottingham Forest FC",
+    "fecha": "2026-12-02T19:30:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Brentford FC",
+    "away": "Arsenal FC",
+    "fecha": "2026-12-02T20:15:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Newcastle United FC",
+    "away": "Manchester United FC",
+    "fecha": "2026-12-02T20:15:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "AFC Bournemouth",
+    "away": "Brighton & Hove Albion FC",
+    "fecha": "2026-12-02T20:15:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Aston Villa FC",
+    "away": "Everton FC",
+    "fecha": "2026-12-02T20:15:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "FC Barcelona",
+    "away": "Club Atlético de Madrid",
+    "fecha": "2026-12-02T20:30:00Z",
     "estado": "timed",
     "odds": {},
     "prediction": {
