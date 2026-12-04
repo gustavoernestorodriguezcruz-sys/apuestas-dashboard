@@ -3,7 +3,7 @@
     "home": "Telstar 1963",
     "away": "FC Groningen",
     "fecha": "2026-12-04T19:00:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -13,7 +13,7 @@
     "home": "FC Bayern München",
     "away": "SC Paderborn 07",
     "fecha": "2026-12-04T19:30:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -23,7 +23,7 @@
     "home": "Toulouse FC",
     "away": "Paris Saint-Germain FC",
     "fecha": "2026-12-04T19:45:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -33,7 +33,7 @@
     "home": "Bologna FC 1909",
     "away": "AS Roma",
     "fecha": "2026-12-04T19:45:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -43,7 +43,7 @@
     "home": "Deportivo Alavés",
     "away": "RCD Espanyol de Barcelona",
     "fecha": "2026-12-04T20:00:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -53,7 +53,7 @@
     "home": "Sheffield United FC",
     "away": "West Ham United FC",
     "fecha": "2026-12-04T20:00:00Z",
-    "estado": "scheduled",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -63,7 +63,7 @@
     "home": "Sporting Clube de Portugal",
     "away": "CS Marítimo",
     "fecha": "2026-12-04T20:15:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
