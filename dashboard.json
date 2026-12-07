@@ -3,7 +3,7 @@
     "home": "Venezia FC",
     "away": "US Sassuolo Calcio",
     "fecha": "2026-12-07T17:30:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -13,7 +13,7 @@
     "home": "ACF Fiorentina",
     "away": "Cagliari Calcio",
     "fecha": "2026-12-07T19:45:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -23,7 +23,7 @@
     "home": "Sevilla FC",
     "away": "Málaga CF",
     "fecha": "2026-12-07T20:00:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -33,7 +33,7 @@
     "home": "FC Alverca",
     "away": "Moreirense FC",
     "fecha": "2026-12-07T20:15:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
