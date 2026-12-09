@@ -3,7 +3,7 @@
     "home": "Real Betis Balompié",
     "away": "Como 1907",
     "fecha": "2026-12-09T17:45:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -13,7 +13,7 @@
     "home": "ŠK Slovan Bratislava",
     "away": "FK Shakhtar Donetsk",
     "fecha": "2026-12-09T17:45:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -23,17 +23,7 @@
     "home": "Rayo Vallecano de Madrid",
     "away": "Athletic Club",
     "fecha": "2026-12-09T19:00:00Z",
-    "estado": "timed",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Preston North End FC",
-    "away": "Portsmouth FC",
-    "fecha": "2026-12-09T19:45:00Z",
-    "estado": "scheduled",
+    "estado": "cancelled",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -42,6 +32,16 @@
   {
     "home": "Derby County FC",
     "away": "Bristol City FC",
+    "fecha": "2026-12-09T19:45:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Preston North End FC",
+    "away": "Portsmouth FC",
     "fecha": "2026-12-09T19:45:00Z",
     "estado": "scheduled",
     "odds": {},
@@ -90,6 +90,16 @@
     }
   },
   {
+    "home": "Racing Club de Lens",
+    "away": "FK Bodø/Glimt",
+    "fecha": "2026-12-09T20:00:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
     "home": "Arsenal FC",
     "away": "Real Madrid CF",
     "fecha": "2026-12-09T20:00:00Z",
@@ -122,16 +132,6 @@
   {
     "home": "PSV",
     "away": "Club Atlético de Madrid",
-    "fecha": "2026-12-09T20:00:00Z",
-    "estado": "timed",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Racing Club de Lens",
-    "away": "FK Bodø/Glimt",
     "fecha": "2026-12-09T20:00:00Z",
     "estado": "timed",
     "odds": {},
