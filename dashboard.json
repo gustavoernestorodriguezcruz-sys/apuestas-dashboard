@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "home": "Hamburger SV",
+    "away": "FC Schalke 04",
+    "fecha": "2026-12-11T19:30:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Udinese Calcio",
+    "away": "Frosinone Calcio",
+    "fecha": "2026-12-11T19:45:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "AJ Auxerre",
+    "away": "Toulouse FC",
+    "fecha": "2026-12-11T19:45:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Elche CF",
+    "away": "Sevilla FC",
+    "fecha": "2026-12-11T20:00:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Bolton Wanderers FC",
+    "away": "Wrexham AFC",
+    "fecha": "2026-12-11T20:00:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Académico de Viseu FC",
+    "away": "FC Arouca",
+    "fecha": "2026-12-11T20:15:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  }
+]
