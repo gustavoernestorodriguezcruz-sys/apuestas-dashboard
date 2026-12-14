@@ -3,7 +3,7 @@
     "home": "Atalanta BC",
     "away": "Genoa CFC",
     "fecha": "2026-12-14T17:30:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -13,7 +13,7 @@
     "home": "Juventus FC",
     "away": "AC Monza",
     "fecha": "2026-12-14T19:45:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -23,7 +23,7 @@
     "home": "Hull City AFC",
     "away": "Tottenham Hotspur FC",
     "fecha": "2026-12-14T20:00:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -33,7 +33,7 @@
     "home": "RCD Espanyol de Barcelona",
     "away": "RC Celta de Vigo",
     "fecha": "2026-12-14T20:00:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -43,7 +43,7 @@
     "home": "Sport Lisboa e Benfica",
     "away": "Sporting Clube de Braga",
     "fecha": "2026-12-14T20:15:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
