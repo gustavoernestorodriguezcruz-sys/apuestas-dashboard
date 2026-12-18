@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "home": "Frosinone Calcio",
+    "away": "SS Lazio",
+    "fecha": "2026-12-18T17:30:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Telstar 1963",
+    "away": "Willem II Tilburg",
+    "fecha": "2026-12-18T19:00:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "FC Bayern München",
+    "away": "SV Werder Bremen",
+    "fecha": "2026-12-18T19:30:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "US Lecce",
+    "away": "FC Internazionale Milano",
+    "fecha": "2026-12-18T19:45:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "West Bromwich Albion FC",
+    "away": "Sheffield United FC",
+    "fecha": "2026-12-18T20:00:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  }
+]
