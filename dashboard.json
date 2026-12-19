@@ -1,49 +1,9 @@
 [
   {
-    "home": "Millwall FC",
-    "away": "Charlton Athletic FC",
-    "fecha": "2026-12-19T12:30:00Z",
-    "estado": "scheduled",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Swansea City AFC",
-    "away": "Preston North End FC",
-    "fecha": "2026-12-19T12:30:00Z",
-    "estado": "scheduled",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Bristol City FC",
-    "away": "Cardiff City FC",
-    "fecha": "2026-12-19T12:30:00Z",
-    "estado": "scheduled",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Brentford FC",
-    "away": "Newcastle United FC",
-    "fecha": "2026-12-19T12:30:00Z",
-    "estado": "timed",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
     "home": "Birmingham City FC",
     "away": "West Ham United FC",
     "fecha": "2026-12-19T12:30:00Z",
-    "estado": "scheduled",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -53,7 +13,47 @@
     "home": "Watford FC",
     "away": "Bolton Wanderers FC",
     "fecha": "2026-12-19T12:30:00Z",
-    "estado": "scheduled",
+    "estado": "inplay",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Brentford FC",
+    "away": "Newcastle United FC",
+    "fecha": "2026-12-19T12:30:00Z",
+    "estado": "inplay",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Millwall FC",
+    "away": "Charlton Athletic FC",
+    "fecha": "2026-12-19T12:30:00Z",
+    "estado": "inplay",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Swansea City AFC",
+    "away": "Preston North End FC",
+    "fecha": "2026-12-19T12:30:00Z",
+    "estado": "inplay",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Bristol City FC",
+    "away": "Cardiff City FC",
+    "fecha": "2026-12-19T12:30:00Z",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -73,26 +73,6 @@
     "home": "US Sassuolo Calcio",
     "away": "Parma Calcio 1913",
     "fecha": "2026-12-19T14:00:00Z",
-    "estado": "timed",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "1. FSV Mainz 05",
-    "away": "1. FC Köln",
-    "fecha": "2026-12-19T14:30:00Z",
-    "estado": "timed",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Bayer 04 Leverkusen",
-    "away": "Eintracht Frankfurt",
-    "fecha": "2026-12-19T14:30:00Z",
     "estado": "timed",
     "odds": {},
     "prediction": {
@@ -120,9 +100,9 @@
     }
   },
   {
-    "home": "AFC Bournemouth",
-    "away": "Coventry City FC",
-    "fecha": "2026-12-19T15:00:00Z",
+    "home": "1. FSV Mainz 05",
+    "away": "1. FC Köln",
+    "fecha": "2026-12-19T14:30:00Z",
     "estado": "timed",
     "odds": {},
     "prediction": {
@@ -130,18 +110,18 @@
     }
   },
   {
-    "home": "Derby County FC",
-    "away": "Lincoln City FC",
-    "fecha": "2026-12-19T15:00:00Z",
-    "estado": "scheduled",
+    "home": "Bayer 04 Leverkusen",
+    "away": "Eintracht Frankfurt",
+    "fecha": "2026-12-19T14:30:00Z",
+    "estado": "timed",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
     }
   },
   {
-    "home": "Southampton FC",
-    "away": "Blackburn Rovers FC",
+    "home": "Norwich City FC",
+    "away": "Wolverhampton Wanderers FC",
     "fecha": "2026-12-19T15:00:00Z",
     "estado": "scheduled",
     "odds": {},
@@ -200,8 +180,28 @@
     }
   },
   {
-    "home": "Norwich City FC",
-    "away": "Wolverhampton Wanderers FC",
+    "home": "Southampton FC",
+    "away": "Blackburn Rovers FC",
+    "fecha": "2026-12-19T15:00:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "AFC Bournemouth",
+    "away": "Coventry City FC",
+    "fecha": "2026-12-19T15:00:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Derby County FC",
+    "away": "Lincoln City FC",
     "fecha": "2026-12-19T15:00:00Z",
     "estado": "scheduled",
     "odds": {},
@@ -240,8 +240,8 @@
     }
   },
   {
-    "home": "CA Osasuna",
-    "away": "Villarreal CF",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
     "fecha": "2026-12-19T17:30:00Z",
     "estado": "timed",
     "odds": {},
@@ -260,8 +260,8 @@
     }
   },
   {
-    "home": "RB Leipzig",
-    "away": "Borussia Dortmund",
+    "home": "CA Osasuna",
+    "away": "Villarreal CF",
     "fecha": "2026-12-19T17:30:00Z",
     "estado": "timed",
     "odds": {},
@@ -300,8 +300,8 @@
     }
   },
   {
-    "home": "FC Barcelona",
-    "away": "Real Sociedad de Fútbol",
+    "home": "FC Utrecht",
+    "away": "SC Heerenveen",
     "fecha": "2026-12-19T20:00:00Z",
     "estado": "timed",
     "odds": {},
@@ -310,8 +310,8 @@
     }
   },
   {
-    "home": "FC Utrecht",
-    "away": "SC Heerenveen",
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de Fútbol",
     "fecha": "2026-12-19T20:00:00Z",
     "estado": "timed",
     "odds": {},
