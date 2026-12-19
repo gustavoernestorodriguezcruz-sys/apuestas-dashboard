@@ -1,15 +1,5 @@
 [
   {
-    "home": "Brentford FC",
-    "away": "Newcastle United FC",
-    "fecha": "2026-12-19T12:30:00Z",
-    "estado": "finished",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
     "home": "Millwall FC",
     "away": "Charlton Athletic FC",
     "fecha": "2026-12-19T12:30:00Z",
@@ -32,6 +22,16 @@
   {
     "home": "Bristol City FC",
     "away": "Cardiff City FC",
+    "fecha": "2026-12-19T12:30:00Z",
+    "estado": "finished",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Brentford FC",
+    "away": "Newcastle United FC",
     "fecha": "2026-12-19T12:30:00Z",
     "estado": "finished",
     "odds": {},
@@ -80,8 +80,8 @@
     }
   },
   {
-    "home": "Bayer 04 Leverkusen",
-    "away": "Eintracht Frankfurt",
+    "home": "1. FSV Mainz 05",
+    "away": "1. FC Köln",
     "fecha": "2026-12-19T14:30:00Z",
     "estado": "finished",
     "odds": {},
@@ -90,8 +90,8 @@
     }
   },
   {
-    "home": "1. FSV Mainz 05",
-    "away": "1. FC Köln",
+    "home": "Bayer 04 Leverkusen",
+    "away": "Eintracht Frankfurt",
     "fecha": "2026-12-19T14:30:00Z",
     "estado": "finished",
     "odds": {},
@@ -120,16 +120,6 @@
     }
   },
   {
-    "home": "Southampton FC",
-    "away": "Blackburn Rovers FC",
-    "fecha": "2026-12-19T15:00:00Z",
-    "estado": "finished",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
     "home": "AFC Bournemouth",
     "away": "Coventry City FC",
     "fecha": "2026-12-19T15:00:00Z",
@@ -150,18 +140,8 @@
     }
   },
   {
-    "home": "Leeds United FC",
-    "away": "Fulham FC",
-    "fecha": "2026-12-19T15:00:00Z",
-    "estado": "finished",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Norwich City FC",
-    "away": "Wolverhampton Wanderers FC",
+    "home": "Southampton FC",
+    "away": "Blackburn Rovers FC",
     "fecha": "2026-12-19T15:00:00Z",
     "estado": "finished",
     "odds": {},
@@ -210,6 +190,26 @@
     }
   },
   {
+    "home": "Leeds United FC",
+    "away": "Fulham FC",
+    "fecha": "2026-12-19T15:00:00Z",
+    "estado": "finished",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Norwich City FC",
+    "away": "Wolverhampton Wanderers FC",
+    "fecha": "2026-12-19T15:00:00Z",
+    "estado": "finished",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
     "home": "Valencia CF",
     "away": "RCD Espanyol de Barcelona",
     "fecha": "2026-12-19T15:15:00Z",
@@ -250,8 +250,8 @@
     }
   },
   {
-    "home": "RB Leipzig",
-    "away": "Borussia Dortmund",
+    "home": "Liverpool FC",
+    "away": "Tottenham Hotspur FC",
     "fecha": "2026-12-19T17:30:00Z",
     "estado": "finished",
     "odds": {},
@@ -260,8 +260,8 @@
     }
   },
   {
-    "home": "Liverpool FC",
-    "away": "Tottenham Hotspur FC",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
     "fecha": "2026-12-19T17:30:00Z",
     "estado": "finished",
     "odds": {},
@@ -293,17 +293,7 @@
     "home": "AS Roma",
     "away": "Juventus FC",
     "fecha": "2026-12-19T19:45:00Z",
-    "estado": "inplay",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "FC Utrecht",
-    "away": "SC Heerenveen",
-    "fecha": "2026-12-19T20:00:00Z",
-    "estado": "inplay",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -313,7 +303,17 @@
     "home": "FC Barcelona",
     "away": "Real Sociedad de Fútbol",
     "fecha": "2026-12-19T20:00:00Z",
-    "estado": "inplay",
+    "estado": "finished",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "FC Utrecht",
+    "away": "SC Heerenveen",
+    "fecha": "2026-12-19T20:00:00Z",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -323,7 +323,7 @@
     "home": "FC Arouca",
     "away": "Casa Pia AC",
     "fecha": "2026-12-19T20:30:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
