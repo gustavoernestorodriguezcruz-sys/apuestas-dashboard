@@ -3,7 +3,7 @@
     "home": "Rio Ave FC",
     "away": "Sport Lisboa e Benfica",
     "fecha": "2026-12-21T18:45:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -13,7 +13,7 @@
     "home": "Chelsea FC",
     "away": "Aston Villa FC",
     "fecha": "2026-12-21T20:00:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -23,7 +23,7 @@
     "home": "Athletic Club",
     "away": "Real Betis Balompié",
     "fecha": "2026-12-21T20:00:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -33,7 +33,7 @@
     "home": "FC Famalicão",
     "away": "FC Porto",
     "fecha": "2026-12-21T20:45:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
