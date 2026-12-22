@@ -1,39 +1,19 @@
 [
   {
-    "home": "Rio Ave FC",
-    "away": "Sport Lisboa e Benfica",
-    "fecha": "2026-12-21T18:45:00Z",
-    "estado": "finished",
+    "home": "Sporting Clube de Braga",
+    "away": "Académico de Viseu FC",
+    "fecha": "2026-12-22T18:45:00Z",
+    "estado": "timed",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
     }
   },
   {
-    "home": "Chelsea FC",
-    "away": "Aston Villa FC",
-    "fecha": "2026-12-21T20:00:00Z",
-    "estado": "finished",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Athletic Club",
-    "away": "Real Betis Balompié",
-    "fecha": "2026-12-21T20:00:00Z",
-    "estado": "finished",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "FC Famalicão",
-    "away": "FC Porto",
-    "fecha": "2026-12-21T20:45:00Z",
-    "estado": "inplay",
+    "home": "Sporting Clube de Portugal",
+    "away": "GD Estoril Praia",
+    "fecha": "2026-12-22T20:45:00Z",
+    "estado": "timed",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
