@@ -1,7 +1,7 @@
 [
   {
-    "home": "Aston Villa FC",
-    "away": "Leeds United FC",
+    "home": "Sheffield United FC",
+    "away": "Middlesbrough FC",
     "fecha": "2026-12-26T12:30:00Z",
     "estado": "finished",
     "odds": {},
@@ -20,8 +20,8 @@
     }
   },
   {
-    "home": "Sheffield United FC",
-    "away": "Middlesbrough FC",
+    "home": "Aston Villa FC",
+    "away": "Leeds United FC",
     "fecha": "2026-12-26T12:30:00Z",
     "estado": "finished",
     "odds": {},
@@ -30,8 +30,8 @@
     }
   },
   {
-    "home": "Tottenham Hotspur FC",
-    "away": "AFC Bournemouth",
+    "home": "Wolverhampton Wanderers FC",
+    "away": "Swansea City AFC",
     "fecha": "2026-12-26T15:00:00Z",
     "estado": "finished",
     "odds": {},
@@ -40,58 +40,8 @@
     }
   },
   {
-    "home": "Portsmouth FC",
-    "away": "Watford FC",
-    "fecha": "2026-12-26T15:00:00Z",
-    "estado": "finished",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Cardiff City FC",
-    "away": "Millwall FC",
-    "fecha": "2026-12-26T15:00:00Z",
-    "estado": "finished",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Ipswich Town FC",
-    "away": "Brentford FC",
-    "fecha": "2026-12-26T15:00:00Z",
-    "estado": "finished",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "West Ham United FC",
-    "away": "Norwich City FC",
-    "fecha": "2026-12-26T15:00:00Z",
-    "estado": "finished",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Preston North End FC",
-    "away": "Derby County FC",
-    "fecha": "2026-12-26T15:00:00Z",
-    "estado": "finished",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Queens Park Rangers FC",
-    "away": "Bristol City FC",
+    "home": "Fulham FC",
+    "away": "Brighton & Hove Albion FC",
     "fecha": "2026-12-26T15:00:00Z",
     "estado": "finished",
     "odds": {},
@@ -150,8 +100,8 @@
     }
   },
   {
-    "home": "Wolverhampton Wanderers FC",
-    "away": "Swansea City AFC",
+    "home": "Preston North End FC",
+    "away": "Derby County FC",
     "fecha": "2026-12-26T15:00:00Z",
     "estado": "finished",
     "odds": {},
@@ -160,8 +110,58 @@
     }
   },
   {
-    "home": "Fulham FC",
-    "away": "Brighton & Hove Albion FC",
+    "home": "Queens Park Rangers FC",
+    "away": "Bristol City FC",
+    "fecha": "2026-12-26T15:00:00Z",
+    "estado": "finished",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Tottenham Hotspur FC",
+    "away": "AFC Bournemouth",
+    "fecha": "2026-12-26T15:00:00Z",
+    "estado": "finished",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Portsmouth FC",
+    "away": "Watford FC",
+    "fecha": "2026-12-26T15:00:00Z",
+    "estado": "finished",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Cardiff City FC",
+    "away": "Millwall FC",
+    "fecha": "2026-12-26T15:00:00Z",
+    "estado": "finished",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Ipswich Town FC",
+    "away": "Brentford FC",
+    "fecha": "2026-12-26T15:00:00Z",
+    "estado": "finished",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "West Ham United FC",
+    "away": "Norwich City FC",
     "fecha": "2026-12-26T15:00:00Z",
     "estado": "finished",
     "odds": {},
@@ -173,7 +173,7 @@
     "home": "Hull City AFC",
     "away": "Liverpool FC",
     "fecha": "2026-12-26T17:30:00Z",
-    "estado": "inplay",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -183,7 +183,7 @@
     "home": "Newcastle United FC",
     "away": "Manchester City FC",
     "fecha": "2026-12-26T20:00:00Z",
-    "estado": "timed",
+    "estado": "finished",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
