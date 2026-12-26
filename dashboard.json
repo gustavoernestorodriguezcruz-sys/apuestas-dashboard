@@ -3,7 +3,7 @@
     "home": "Sheffield United FC",
     "away": "Middlesbrough FC",
     "fecha": "2026-12-26T12:30:00Z",
-    "estado": "scheduled",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -13,7 +13,7 @@
     "home": "Aston Villa FC",
     "away": "Leeds United FC",
     "fecha": "2026-12-26T12:30:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -23,27 +23,7 @@
     "home": "Bolton Wanderers FC",
     "away": "Burnley FC",
     "fecha": "2026-12-26T12:30:00Z",
-    "estado": "scheduled",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Fulham FC",
-    "away": "Brighton & Hove Albion FC",
-    "fecha": "2026-12-26T15:00:00Z",
-    "estado": "timed",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Charlton Athletic FC",
-    "away": "Southampton FC",
-    "fecha": "2026-12-26T15:00:00Z",
-    "estado": "scheduled",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -100,30 +80,20 @@
     }
   },
   {
-    "home": "Preston North End FC",
-    "away": "Derby County FC",
-    "fecha": "2026-12-26T15:00:00Z",
-    "estado": "scheduled",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Queens Park Rangers FC",
-    "away": "Bristol City FC",
-    "fecha": "2026-12-26T15:00:00Z",
-    "estado": "scheduled",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Tottenham Hotspur FC",
-    "away": "AFC Bournemouth",
+    "home": "Fulham FC",
+    "away": "Brighton & Hove Albion FC",
     "fecha": "2026-12-26T15:00:00Z",
     "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Charlton Athletic FC",
+    "away": "Southampton FC",
+    "fecha": "2026-12-26T15:00:00Z",
+    "estado": "scheduled",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -164,6 +134,36 @@
     "away": "Norwich City FC",
     "fecha": "2026-12-26T15:00:00Z",
     "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Preston North End FC",
+    "away": "Derby County FC",
+    "fecha": "2026-12-26T15:00:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Queens Park Rangers FC",
+    "away": "Bristol City FC",
+    "fecha": "2026-12-26T15:00:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Tottenham Hotspur FC",
+    "away": "AFC Bournemouth",
+    "fecha": "2026-12-26T15:00:00Z",
+    "estado": "timed",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
