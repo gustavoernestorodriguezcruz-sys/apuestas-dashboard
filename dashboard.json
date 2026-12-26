@@ -10,16 +10,6 @@
     }
   },
   {
-    "home": "Bolton Wanderers FC",
-    "away": "Burnley FC",
-    "fecha": "2026-12-26T12:30:00Z",
-    "estado": "scheduled",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
     "home": "Aston Villa FC",
     "away": "Leeds United FC",
     "fecha": "2026-12-26T12:30:00Z",
@@ -30,9 +20,9 @@
     }
   },
   {
-    "home": "Wolverhampton Wanderers FC",
-    "away": "Swansea City AFC",
-    "fecha": "2026-12-26T15:00:00Z",
+    "home": "Bolton Wanderers FC",
+    "away": "Burnley FC",
+    "fecha": "2026-12-26T12:30:00Z",
     "estado": "scheduled",
     "odds": {},
     "prediction": {
@@ -92,6 +82,16 @@
   {
     "home": "Lincoln City FC",
     "away": "West Bromwich Albion FC",
+    "fecha": "2026-12-26T15:00:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Wolverhampton Wanderers FC",
+    "away": "Swansea City AFC",
     "fecha": "2026-12-26T15:00:00Z",
     "estado": "scheduled",
     "odds": {},
