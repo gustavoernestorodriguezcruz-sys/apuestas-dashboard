@@ -1,8 +1,8 @@
 [
   {
-    "home": "Coventry City FC",
-    "away": "Chelsea FC",
-    "fecha": "2026-12-27T14:00:00Z",
+    "home": "CS Marítimo",
+    "away": "Sporting Clube de Braga",
+    "fecha": "2026-12-28T18:00:00Z",
     "estado": "timed",
     "odds": {},
     "prediction": {
@@ -10,9 +10,9 @@
     }
   },
   {
-    "home": "CD Santa Clara",
-    "away": "CF Estrela da Amadora",
-    "fecha": "2026-12-27T15:30:00Z",
+    "home": "Gil Vicente FC",
+    "away": "FC Arouca",
+    "fecha": "2026-12-28T18:45:00Z",
     "estado": "timed",
     "odds": {},
     "prediction": {
@@ -20,19 +20,9 @@
     }
   },
   {
-    "home": "Manchester United FC",
-    "away": "Nottingham Forest FC",
-    "fecha": "2026-12-27T16:30:00Z",
-    "estado": "timed",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Crystal Palace FC",
-    "away": "Arsenal FC",
-    "fecha": "2026-12-27T19:00:00Z",
+    "home": "FC Porto",
+    "away": "CD Nacional",
+    "fecha": "2026-12-28T20:45:00Z",
     "estado": "timed",
     "odds": {},
     "prediction": {
