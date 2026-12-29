@@ -1,29 +1,169 @@
 [
   {
-    "home": "CS Marítimo",
-    "away": "Sporting Clube de Braga",
-    "fecha": "2026-12-28T18:00:00Z",
-    "estado": "finished",
+    "home": "Wrexham AFC",
+    "away": "Blackburn Rovers FC",
+    "fecha": "2026-12-29T18:00:00Z",
+    "estado": "scheduled",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
     }
   },
   {
-    "home": "Gil Vicente FC",
-    "away": "FC Arouca",
-    "fecha": "2026-12-28T18:45:00Z",
-    "estado": "finished",
+    "home": "Casa Pia AC",
+    "away": "FC Famalicão",
+    "fecha": "2026-12-29T18:45:00Z",
+    "estado": "timed",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
     }
   },
   {
-    "home": "FC Porto",
-    "away": "CD Nacional",
-    "fecha": "2026-12-28T20:45:00Z",
-    "estado": "inplay",
+    "home": "Tottenham Hotspur FC",
+    "away": "Brighton & Hove Albion FC",
+    "fecha": "2026-12-29T19:30:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Hull City AFC",
+    "away": "Leeds United FC",
+    "fecha": "2026-12-29T19:30:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Norwich City FC",
+    "away": "Charlton Athletic FC",
+    "fecha": "2026-12-29T19:45:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Derby County FC",
+    "away": "Sheffield United FC",
+    "fecha": "2026-12-29T19:45:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Millwall FC",
+    "away": "Portsmouth FC",
+    "fecha": "2026-12-29T19:45:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Watford FC",
+    "away": "Wolverhampton Wanderers FC",
+    "fecha": "2026-12-29T19:45:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Middlesbrough FC",
+    "away": "Bolton Wanderers FC",
+    "fecha": "2026-12-29T19:45:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Bristol City FC",
+    "away": "Stoke City FC",
+    "fecha": "2026-12-29T19:45:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Burnley FC",
+    "away": "Lincoln City FC",
+    "fecha": "2026-12-29T19:45:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Swansea City AFC",
+    "away": "Queens Park Rangers FC",
+    "fecha": "2026-12-29T19:45:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "West Bromwich Albion FC",
+    "away": "Preston North End FC",
+    "fecha": "2026-12-29T19:45:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Birmingham City FC",
+    "away": "Cardiff City FC",
+    "fecha": "2026-12-29T20:00:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Everton FC",
+    "away": "Manchester City FC",
+    "fecha": "2026-12-29T20:15:00Z",
+    "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Southampton FC",
+    "away": "West Ham United FC",
+    "fecha": "2026-12-29T20:15:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Sport Lisboa e Benfica",
+    "away": "Sporting Clube de Portugal",
+    "fecha": "2026-12-29T20:45:00Z",
+    "estado": "timed",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
