@@ -3,7 +3,7 @@
     "home": "Wrexham AFC",
     "away": "Blackburn Rovers FC",
     "fecha": "2026-12-29T18:00:00Z",
-    "estado": "scheduled",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -13,7 +13,7 @@
     "home": "Casa Pia AC",
     "away": "FC Famalicão",
     "fecha": "2026-12-29T18:45:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -80,16 +80,6 @@
     }
   },
   {
-    "home": "Middlesbrough FC",
-    "away": "Bolton Wanderers FC",
-    "fecha": "2026-12-29T19:45:00Z",
-    "estado": "scheduled",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
     "home": "Norwich City FC",
     "away": "Charlton Athletic FC",
     "fecha": "2026-12-29T19:45:00Z",
@@ -130,9 +120,9 @@
     }
   },
   {
-    "home": "Birmingham City FC",
-    "away": "Cardiff City FC",
-    "fecha": "2026-12-29T20:00:00Z",
+    "home": "Middlesbrough FC",
+    "away": "Bolton Wanderers FC",
+    "fecha": "2026-12-29T19:45:00Z",
     "estado": "scheduled",
     "odds": {},
     "prediction": {
@@ -140,9 +130,9 @@
     }
   },
   {
-    "home": "Southampton FC",
-    "away": "West Ham United FC",
-    "fecha": "2026-12-29T20:15:00Z",
+    "home": "Birmingham City FC",
+    "away": "Cardiff City FC",
+    "fecha": "2026-12-29T20:00:00Z",
     "estado": "scheduled",
     "odds": {},
     "prediction": {
@@ -154,6 +144,16 @@
     "away": "Manchester City FC",
     "fecha": "2026-12-29T20:15:00Z",
     "estado": "timed",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Southampton FC",
+    "away": "West Ham United FC",
+    "fecha": "2026-12-29T20:15:00Z",
+    "estado": "scheduled",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
