@@ -3,7 +3,7 @@
     "home": "Coventry City FC",
     "away": "Brentford FC",
     "fecha": "2026-12-30T19:30:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -13,27 +13,7 @@
     "home": "Newcastle United FC",
     "away": "Nottingham Forest FC",
     "fecha": "2026-12-30T19:30:00Z",
-    "estado": "timed",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Manchester United FC",
-    "away": "Sunderland AFC",
-    "fecha": "2026-12-30T19:30:00Z",
-    "estado": "timed",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Fulham FC",
-    "away": "Arsenal FC",
-    "fecha": "2026-12-30T19:30:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -43,7 +23,27 @@
     "home": "Crystal Palace FC",
     "away": "AFC Bournemouth",
     "fecha": "2026-12-30T19:30:00Z",
-    "estado": "timed",
+    "estado": "inplay",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Manchester United FC",
+    "away": "Sunderland AFC",
+    "fecha": "2026-12-30T19:30:00Z",
+    "estado": "inplay",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Fulham FC",
+    "away": "Arsenal FC",
+    "fecha": "2026-12-30T19:30:00Z",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -53,7 +53,7 @@
     "home": "GD Estoril Praia",
     "away": "FC Alverca",
     "fecha": "2026-12-30T20:15:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -63,7 +63,7 @@
     "home": "Ipswich Town FC",
     "away": "Chelsea FC",
     "fecha": "2026-12-30T20:15:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
@@ -73,7 +73,7 @@
     "home": "Aston Villa FC",
     "away": "Liverpool FC",
     "fecha": "2026-12-30T20:15:00Z",
-    "estado": "timed",
+    "estado": "inplay",
     "odds": {},
     "prediction": {
       "recommendation": "⚠️ Sin datos"
