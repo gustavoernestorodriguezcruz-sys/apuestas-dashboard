@@ -1,7 +1,7 @@
 [
   {
-    "home": "Newcastle United FC",
-    "away": "Nottingham Forest FC",
+    "home": "Coventry City FC",
+    "away": "Brentford FC",
     "fecha": "2026-12-30T19:30:00Z",
     "estado": "timed",
     "odds": {},
@@ -10,8 +10,8 @@
     }
   },
   {
-    "home": "Coventry City FC",
-    "away": "Brentford FC",
+    "home": "Newcastle United FC",
+    "away": "Nottingham Forest FC",
     "fecha": "2026-12-30T19:30:00Z",
     "estado": "timed",
     "odds": {},
