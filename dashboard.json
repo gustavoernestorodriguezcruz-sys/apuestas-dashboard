@@ -3,6 +3,26 @@
     "home": "Millwall FC",
     "away": "Wolverhampton Wanderers FC",
     "fecha": "2027-01-01T12:30:00Z",
+    "estado": "inplay",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Birmingham City FC",
+    "away": "Portsmouth FC",
+    "fecha": "2027-01-01T15:00:00Z",
+    "estado": "scheduled",
+    "odds": {},
+    "prediction": {
+      "recommendation": "⚠️ Sin datos"
+    }
+  },
+  {
+    "home": "Southampton FC",
+    "away": "Cardiff City FC",
+    "fecha": "2027-01-01T15:00:00Z",
     "estado": "scheduled",
     "odds": {},
     "prediction": {
@@ -40,18 +60,8 @@
     }
   },
   {
-    "home": "Birmingham City FC",
-    "away": "Portsmouth FC",
-    "fecha": "2027-01-01T15:00:00Z",
-    "estado": "scheduled",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Southampton FC",
-    "away": "Cardiff City FC",
+    "home": "Middlesbrough FC",
+    "away": "Preston North End FC",
     "fecha": "2027-01-01T15:00:00Z",
     "estado": "scheduled",
     "odds": {},
@@ -92,16 +102,6 @@
   {
     "home": "Derby County FC",
     "away": "Blackburn Rovers FC",
-    "fecha": "2027-01-01T15:00:00Z",
-    "estado": "scheduled",
-    "odds": {},
-    "prediction": {
-      "recommendation": "⚠️ Sin datos"
-    }
-  },
-  {
-    "home": "Middlesbrough FC",
-    "away": "Preston North End FC",
     "fecha": "2027-01-01T15:00:00Z",
     "estado": "scheduled",
     "odds": {},
